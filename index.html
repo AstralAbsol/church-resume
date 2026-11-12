@@ -11,77 +11,104 @@
     <h1>Hello my name is Blaine Church</h1>
 
     <main>
-        <main id="mainsection">
-            <section class="highlight box">
-                Summary: in this resume i will explain the details of my education, work experience, skills, and achievements
-            </section>
-            <section class="box">
-                Education: I graduated from del rio high school in 2020. I then went southwest texas college in 2021 then i graduated with an associates degree in 2025. A short time later i enrolled
-                in my current degree program for my bachelor of science at sulross state university.
-                </section>
-                <section class="box">
-                    <p><strong>Work Experience:</strong> I do not have any work experience of any kind.</p>
-                    <p><strong>Skills:</strong> I have experience creating websites in HTML and JavaScript. I have passed a certification exam for Microsoft Excel.</p>
-                
-                    <!-- Skills Row -->
-                    <div class="skillsrow">
-                        <span class="skillbadge">HTML</span>
-                        <span class="skillbadge">JavaScript</span>
-                        <span class="skillbadge">Microsoft Excel</span>
-                    </div>
-                </section>
+        <section class="highlight box">
+            Summary: in this resume i will explain the details of my education, work experience, skills, and achievements
+        </section>
+        <section class="box">
+            Education: I graduated from del rio high school in 2020. I then went southwest texas college in 2021 then i graduated with an associates degree in 2025. A short time later i enrolled
+            in my current degree program for my bachelor of science at sulross state university.
+        </section>
+        <section class="box">
+            <p><strong>Work Experience:</strong> I do not have any work experience of any kind.</p>
+            <p><strong>Skills:</strong> I have experience creating websites in HTML and JavaScript. I have passed a certification exam for Microsoft Excel.</p>
 
-                <section class="box">
-                    Achievements: I have a high school diploma from Del Rio High School. I have an Associate of Applied Science from Southwest Texas College. I have managed to get certification for Microsoft Excel.
-                </section>
+            <!-- Skills Row -->
+            <div class="skillsrow">
+                <span class="skillbadge">HTML</span>
+                <span class="skillbadge">JavaScript</span>
+                <span class="skillbadge">Microsoft Excel</span>
+            </div>
+        </section>
+
+        <section class="box">
+            Achievements: I have a high school diploma from Del Rio High School. I have an Associate of Applied Science from Southwest Texas College. I have managed to get certification for Microsoft Excel.
+        </section>
 
 
-                <!-- Project Gallery Section using CSS Grid -->
-                <section id="project-gallery">
-                    <h2>Project Gallery</h2>
-                    <div class="projectgrid">
-                        <div class="projectcard">
-                            <h3>My final assigment</h3>
-                            <p>When i was attending swtxc i was tasked with creating a website using javascript </p>
-                        </div>
-                        <div class="projectcard">
-                            <h3>Excel certification test</h3>
-                            <p>While attending southwest texas college i ended up completing and pasing a micrisoft excel certification exam</p>
-                        </div>
-                        <div class="projectcard">
-                            <h3>Computer Ethics</h3>
-                            <p>I attended a class that taught computer ethics during this years summer 1 semester. I learned many valuable things from it.</p>
-                        </div>
-                        <div class="projectcard">
-                            <h3>Computer science 1</h3>
-                            <p>I took this class as refresher course when i started attending sul ross.</p>
-                        </div>
-                    </div>
-                </section>
+        <!-- Project Gallery Section using CSS Grid -->
+        <section id="project-gallery">
+            <h2>Project Gallery</h2>
+            <div class="projectgrid">
+                <div class="projectcard">
+                    <h3>My final assigment</h3>
+                    <p>When i was attending swtxc i was tasked with creating a website using javascript </p>
+                </div>
+                <div class="projectcard">
+                    <h3>Excel certification test</h3>
+                    <p>While attending southwest texas college i ended up completing and pasing a micrisoft excel certification exam</p>
+                </div>
+                <div class="projectcard">
+                    <h3>Computer Ethics</h3>
+                    <p>I attended a class that taught computer ethics during this years summer 1 semester. I learned many valuable things from it.</p>
+                </div>
+                <div class="projectcard">
+                    <h3>Computer science 1</h3>
+                    <p>I took this class as refresher course when i started attending sul ross.</p>
+                </div>
+            </div>
+        </section>
 
-        </main>
+
     </main>
 
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Have a question? Send me a message.</p>
 
-    <nav class="footer nav">
-        <a href="about.html">About Me</a>
+        <form onsubmit="event.preventDefault()">
+            <label for="name">Full Name: *</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name"
+                   minlength="2" maxlength="50" required>
 
-        <a href="hobbies.html">My Hobbies</a>
+            <label for="email">Email Address: *</label>
+            <input type="email" id="email" name="email"
+                   placeholder="you@example.com" required>
 
-        <a href="contact.html">contact info</a>
-    </nav>
+            <label for="subject">Reason for Contacting:</label>
+            <select id="subject" name="subject">
+                <option value="general">General Question</option>
+                <option value="project">Project Collaboration</option>
+                <option value="feedback">Feedback</option>
+            </select>
 
-    <!
-    --
+            <label for="phone">Phone Number (Optional):</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="123-456-7890">
 
-    In index.html
+            <label for="message">Your Message: *</label>
+            <textarea id="message" name="message" rows="5"
+                      minlength="10" maxlength="500"
+                      placeholder="Write your message here (min 10 characters)..." required></textarea>
 
-    --
-    >
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+
+        <nav class="footer nav">
+            <a href="about.html">About Me</a>
+
+            <a href="hobbies.html">My Hobbies</a>
+
+            <a href="contact.html">contact info</a>
+        </nav>
+
+        <! --In index.html-- >
 
 
 
-    <img src="images/personal.jpeg" alt="Photo of my face" width="500" height="300" />
+        <img src="images/personal.jpeg" alt="Photo of my face" width="500" height="300" />
 
 </body>
 </html>
