@@ -53,3 +53,7 @@ function getTimeGreeting(hour) {
         return `Good night, ${myname}.dont stay up too late`;
     } 
 }
+
+
+const currentHour = new Date().getHours();
+greetingEl.textContent = getTimeGreeting(currentHour);
