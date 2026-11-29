@@ -33,6 +33,31 @@ img {
     box-shadow: 4px 8px rgba(0, 0, 0, 0.1);
     margin-top: 20px;
 }
+
+/* Header & Greeting*/
+#siteheader {
+    background-color: #ffffff;
+    border-left: 5px solid #2980b9;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.headertop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+greetingtext {
+    margin: 8px 0 0;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #2980b9;
+}
  
 /*class selectors*/
 .intro text {
