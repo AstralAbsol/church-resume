@@ -61,10 +61,12 @@ greetingEl.textContent = getTimeGreeting(currentHour);
 
 
 //  Dark mode button
-const toggleBtn = document.querySelector("#darkmodetoggle");
+const darkModeBtn = document.querySelector("#darkmodetoggle");
 
-toggleBtn.addEventListener("click", function () {
-    const isDark = document.body.classList.toggle("dark");
-    toggleBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
-    toggleBtn.setAttribute("aria-pressed", String(isDark));
-});
+if (darkModeBtn) {
+    darkModeBtn.addEventListener("click", function () {
+        const isDark = document.body.classList.toggle("dark");
+        darkModeBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+        darkModeBtn.setAttribute("aria-pressed", String(isDark));
+    });
+}
