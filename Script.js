@@ -70,3 +70,23 @@ if (darkModeBtn) {
         darkModeBtn.setAttribute("aria-pressed", String(isDark));
     });
 }
+
+
+// Clickable cards that reveal details
+const projectCards = document.querySelectorAll(".projectcard");
+
+projectCards.forEach(function (card) {
+    card.addEventListener("click", function () {
+        const isExpanded = card.classList.toggle("expanded");
+        const detailsEl = card.querySelector(".carddetails");
+        const extraText = card.dataset.details;
+
+        if (isExpanded) {
+            detailsEl.textContent = extraText;
+            detailsEl.hidden = false;
+        } else {
+            detailsEl.textContent = "";
+            detailsEl.hidden = true;
+        }
+    });
+});
