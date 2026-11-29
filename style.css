@@ -160,13 +160,20 @@ img {
         font-size: 0.9rem;
         font-weight: bold;
     }
-    /* ---  CSS Grid Project Gallery --- */
-    #project-gallery {
+
+/* --- CSS Grid Project Gallery & Clickable Cards --- */
+       #projectgallery {
         background-color: #f0f4f8;
         border-left: 5px solid #2980b9;
         padding: 15px;
         margin-bottom: 20px;
     }
+
+.helpernote {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-top: 4px;
+}
 
     .projectgrid {
         display: grid;
@@ -176,12 +183,24 @@ img {
         margin-top: 15px;
     }
 
-    .projectcard {
-        background-color: #ffffff;
-        border: 1px solid #bdc3c7;
-        border-radius: 6px;
-        padding: 15px;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+.projectcard {
+    background-color: #ffffff;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+    .projectcard:hover {
+        transform: translateY(-2px);
+        border-color: #2980b9;
+    }
+
+    .projectcard.expanded {
+        border: 2px solid #2980b9;
+        background-color: #eaf4fc;
     }
 
 
@@ -190,7 +209,15 @@ img {
             color: #2c3e50;
             margin-bottom: 8px;
         }
-    
+
+.carddetails {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #7f8c8d;
+    font-size: 0.95rem;
+    color: #1f4e78;
+}
+
     /* Medium-width Layout (Tablet view ~800px) */
     @media screen and (max-width: 900px) {
         body {margin: 15px;}
