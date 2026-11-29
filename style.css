@@ -277,3 +277,159 @@ img {
             outline-offset: 2px;
             background-color: #fdebd0;
         }
+
+
+/* =====================
+    DARK MODE PALETTE 
+   ==================== */
+body.dark {
+    background-color: #12161f;
+    color: #e6edf3;
+}
+
+    body.dark h1 {
+        color: #f0f6fc;
+        border-bottom-color: #58a6ff;
+    }
+
+    body.dark h2 {
+        color: #79c0ff;
+    }
+
+    body.dark #siteheader {
+        background-color: #1b2230;
+        border-left-color: #58a6ff;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    body.dark .greetingtext {
+        color: #79c0ff;
+    }
+
+    body.dark #darkmodetoggle {
+        background-color: #388bfd;
+        color: #ffffff;
+    }
+
+        body.dark #darkmodetoggle:hover {
+            background-color: #58a6ff;
+        }
+
+    body.dark .box,
+    body.dark .highlight.box {
+        background-color: #1b2230;
+        color: #e6edf3;
+        border-left-color: #f85149;
+    }
+
+    body.dark .skillbadge {
+        background-color: #1f6feb;
+        color: #f0f6fc;
+    }
+
+    body.dark #projectgallery,
+    body.dark #contact {
+        background-color: #1b2230;
+        border-left-color: #58a6ff;
+    }
+
+    body.dark .helpernote {
+        color: #9ba7b4;
+    }
+
+    body.dark .projectcard {
+        background-color: #242d3d;
+        border-color: #3a4659;
+        color: #e6edf3;
+    }
+
+        body.dark .projectcard h3 {
+            color: #f0f6fc;
+        }
+
+        body.dark .projectcard.expanded {
+            background-color: #1f334d;
+            border-color: #79c0ff;
+        }
+
+    body.dark .carddetails {
+        color: #c9e3ff;
+        border-top-color: #4f5f78;
+    }
+
+    body.dark #goalinput {
+        background-color: #242d3d;
+        color: #f0f6fc;
+        border-color: #3a4659;
+    }
+
+    body.dark .goalitem {
+        background-color: #242d3d;
+        border-color: #3a4659;
+        color: #e6edf3;
+    }
+
+    body.dark .feedbackmsg,
+    body.dark .charcounter.near-limit {
+        color: #ff7b72;
+    }
+
+    body.dark .charcounter {
+        color: #9ba7b4;
+    }
+
+    body.dark #contact input,
+    body.dark #contact select,
+    body.dark #contact textarea {
+        background-color: #242d3d;
+        color: #f0f6fc;
+        border-color: #3a4659;
+    }
+
+    body.dark #contact label {
+        color: #e6edf3;
+    }
+
+    body.dark #contact button {
+        background-color: #1f6feb;
+        color: #ffffff;
+    }
+
+        body.dark #contact button:hover {
+            background-color: #388bfd;
+        }
+
+        body.dark #contact input:focus-visible,
+        body.dark #contact select:focus-visible,
+        body.dark #contact textarea:focus-visible,
+        body.dark #contact button:focus-visible {
+            outline: 3px solid #f0883e;
+            background-color: #2d3a50;
+        }
+
+    body.dark .thankyoubox {
+        background-color: #163326;
+        border-left-color: #3fb950;
+        color: #aff5b4;
+    }
+
+    body.dark .footer.nav {
+        background-color: #1b2230;
+    }
+
+    body.dark nav a {
+        color: #79c0ff;
+    }
+
+        body.dark nav a:focus {
+            outline: 3px solid #f0883e;
+            background-color: #2d3a50;
+        }
+
+    body.dark #biosection,
+    body.dark #listsection,
+    body.dark #infosection {
+        background-color: #1b2230;
+        color: #e6edf3;
+        border-color: #d29922;
+    }
