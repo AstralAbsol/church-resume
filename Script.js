@@ -86,6 +86,11 @@ projectCards.forEach(function (card) {
             detailsEl.hidden = false;
         } else {
             detailsEl.textContent = "";
+               detailsEl.hidden = true;
+        }
+    });
+});
+
 
             //  A list visitors can add to
 const goalInput = document.querySelector("#goalinput");
@@ -134,7 +139,4 @@ goalInput.addEventListener("keydown", function (event) {
         addGoalItem();
     }
 });
-            detailsEl.hidden = true;
-        }
-    });
-});
+         
