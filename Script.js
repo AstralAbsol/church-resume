@@ -53,13 +53,10 @@ function getTimeGreeting(hour) {
         return `Good night, ${myname}.dont stay up too late`;
     } 
 }
-
-
-const currentHour = new Date().getHours();
-greetingEl.textContent = getTimeGreeting(currentHour);
-
-
-
+if (greetingEl) {
+    const currentHour = new Date().getHours();
+    greetingEl.textContent = getTimeGreeting(currentHour);
+}
 //  Dark mode button
 const darkModeBtn = document.querySelector("#darkmodetoggle");
 
@@ -86,13 +83,14 @@ projectCards.forEach(function (card) {
             detailsEl.hidden = false;
         } else {
             detailsEl.textContent = "";
-               detailsEl.hidden = true;
+            detailsEl.hidden = true;
         }
     });
 });
 
 
-            //  A list visitors can add to
+
+//  A list visitors can add to
 const goalInput = document.querySelector("#goalinput");
 const addGoalBtn = document.querySelector("#addgoalbtn");
 const goalList = document.querySelector("#goallist");
@@ -139,7 +137,7 @@ goalInput.addEventListener("keydown", function (event) {
         addGoalItem();
     }
 });
-         
+
 //  Live character counter
 const messageTextarea = document.querySelector("#message");
 const charCounter = document.querySelector("#charcounter");
@@ -156,6 +154,7 @@ function updateCharCounter() {
         charCounter.classList.remove("nearlimit");
     }
 }
+
 
 messageTextarea.addEventListener("input", updateCharCounter);
 updateCharCounter();

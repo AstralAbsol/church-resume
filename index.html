@@ -9,15 +9,14 @@
     <script src="Script.js" defer></script>
 </head>
 <body>
-     <header id="siteheader">
-     <div class="headertop">
-         <h1 id="pagetitle">Hello my name is Blaine Church</h1>
-         <button type="button" id="darkmodetoggle" aria-pressed="false">Dark Mode</button>
-     </div>
-     <!-- Time-based greeting -->
-     <p id="greeting" class="greetingtext"></p>
- </header>
-
+    <header id="siteheader">
+        <div class="headertop">
+            <h1 id="pagetitle">Hello my name is Blaine Church</h1>
+            <button type="button" id="darkmodetoggle" aria-pressed="false">Dark Mode</button>
+        </div>
+        <!-- Time-based greeting -->
+        <p id="greeting" class="greetingtext"></p>
+    </header>
     <main>
         <section class="highlight box">
             Summary: in this resume i will explain the details of my education, work experience, skills, and achievements
@@ -43,56 +42,56 @@
         </section>
 
 
-        <!-- Project Gallery Section using CSS Grid -->
-          <section id="projectgallery">
-      <h2>Project Gallery</h2>
-      <p class="helpernote">Click any project card to view extra details.</p>
-      <div class="projectgrid">
-          <div class="projectcard" data-details="I built a multi-section site using  JavaScript as a class project at Southwest Texas College.">
-              <h3>My final assigment</h3>
-              <p>When i was attending swtxc i was tasked with creating a website using javascript as one of my class projects</p>
-              <p class="carddetails" hidden></p>
-          </div>
-          <div class="projectcard" data-details="I earned official Microsoft Excel certification at Southwest Texas College.">
-              <h3>Excel certification test</h3>
-              <p>While attending southwest texas college i ended up completing and pasing a microsoft excel certification exam</p>
-              <p class="carddetails" hidden></p>
-          </div>
-          <div class="projectcard" data-details="I completed this class during this years Summer 1 semester.">
-              <h3>Computer Ethics</h3>
-              <p>I attended a class that taught computer ethics during this years summer 1 semester. I learned many valuable things from it.</p>
-              <p class="carddetails" hidden></p>
-          </div>
-          <div class="projectcard" data-details="I took this refresher course at Sul Ross State University to refresh my skills.">
-              <h3>Computer science 1</h3>
-              <p>I took this class as refresher course when i started attending sul ross.</p>
-              <p class="carddetails" hidden></p>
-          </div>
-      </div>
+        <!--Clickable cards that reveal details -->
+        <section id="projectgallery">
+            <h2>Project Gallery</h2>
+            <p class="helpernote">Click any project card to view extra details.</p>
+            <div class="projectgrid">
+                <div class="projectcard" data-details="I built a multi-section site using  JavaScript as a class project at Southwest Texas College.">
+                    <h3>My final assigment</h3>
+                    <p>When i was attending swtxc i was tasked with creating a website using javascript as one of my class projects</p>
+                    <p class="carddetails" hidden></p>
+                </div>
+                <div class="projectcard" data-details="I earned official Microsoft Excel certification at Southwest Texas College.">
+                    <h3>Excel certification test</h3>
+                    <p>While attending southwest texas college i ended up completing and pasing a microsoft excel certification exam</p>
+                    <p class="carddetails" hidden></p>
+                </div>
+                <div class="projectcard" data-details="I completed this class during this years Summer 1 semester.">
+                    <h3>Computer Ethics</h3>
+                    <p>I attended a class that taught computer ethics during this years summer 1 semester. I learned many valuable things from it.</p>
+                    <p class="carddetails" hidden></p>
+                </div>
+                <div class="projectcard" data-details="I took this refresher course at Sul Ross State University to refresh my skills.">
+                    <h3>Computer science 1</h3>
+                    <p>I took this class as refresher course when i started attending sul ross.</p>
+                    <p class="carddetails" hidden></p>
+                </div>
             </div>
         </section>
 
-            <!-- Interactive learning goals list -->
-    <section id="goalssection" class="box">
-        <h2>Learning Goals</h2>
-        <p class="helpernote">Add a topic or skill you want to explore next.</p>
-        <div class="goalcontrols">
-            <input type="text" id="goalinput" placeholder="e.g., CSS Grid animations or Python">
-            <button type="button" id="addgoalbtn">Add Goal</button>
-        </div>
-        <p id="goalfeedback" class="feedbackmsg" role="alert"></p>
-        <ul id="goallist" class="goallist"></ul>
-    </section>
-</main>
 
-
+        <!-- Interactive learning goals list -->
+        <section id="goalssection" class="box">
+            <h2>Learning Goals</h2>
+            <p class="helpernote">Add a topic or skill you want to explore next.</p>
+            <div class="goalcontrols">
+                <input type="text" id="goalinput" placeholder="e.g., CSS Grid animations or Python">
+                <button type="button" id="addgoalbtn">Add Goal</button>
+            </div>
+            <p id="goalfeedback" class="feedbackmsg" role="alert"></p>
+            <ul id="goallist" class="goallist"></ul>
+        </section>
     </main>
+
+
+
 
     <section id="contact">
         <h2>Contact Me</h2>
         <p>Have a question? Send me a message.</p>
 
-        <form onsubmit="event.preventDefault()">
+        <form id="contactform">
             <label for="name">Full Name: *</label>
             <input type="text" id="name" name="name"
                    placeholder="Enter your full name"
@@ -104,9 +103,9 @@
 
             <label for="subject">Reason for Contacting:</label>
             <select id="subject" name="subject">
-                <option value="general">General Question</option>
-                <option value="project">Project Collaboration</option>
-                <option value="feedback">Feedback</option>
+                <option value="General Question">General Question</option>
+                <option value="Project Collaboration">Project Collaboration</option>
+                <option value="Feedback">Feedback</option>
             </select>
 
             <label for="phone">Phone Number (Optional):</label>
@@ -117,29 +116,30 @@
             <textarea id="message" name="message" rows="5"
                       minlength="10" maxlength="500"
                       placeholder="Write your message here (min 10 characters)..." required></textarea>
-              <!-- Live character counter -->
-<p id="charcounter" class="charcounter">0 / 500 characters</p>
+            <!-- Live character counter -->
+            <p id="charcounter" class="charcounter">0 / 500 characters</p>
 
             <button type="submit">Send Message</button>
         </form>
-         <!-- B6: Personalized thankyou message -->
- <div id="thankyoumessage" class="thankyoubox" hidden></div>
+
+        <!-- Personalized thankyou message -->
+        <div id="thankyoumessage" class="thankyoubox" hidden></div>
     </section>
 
 
-        <nav class="footer nav">
-            <a href="about.html">About Me</a>
+    <nav class="footer nav">
+        <a href="about.html">About Me</a>
 
-            <a href="hobbies.html">My Hobbies</a>
+        <a href="hobbies.html">My Hobbies</a>
 
-            <a href="contact.html">contact info</a>
-        </nav>
+        <a href="contact.html">contact info</a>
+    </nav>
 
-        <! --In index.html-- >
+    <!-- In index.html -->
 
 
 
-        <img src="images/personal.jpeg" alt="Photo of my face" width="500" height="300" />
+    <img src="images/personal.jpeg" alt="Photo of my face" width="500" height="300" />
 
 </body>
 </html>

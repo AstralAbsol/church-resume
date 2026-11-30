@@ -7,7 +7,7 @@ body {
     color: #333333;
     max-width: 100%;
     overflow-x: hidden;
-     transition: background-color 0.25s ease, color 0.25s ease;
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 h1 {
@@ -15,7 +15,7 @@ h1 {
     color: #2c3e50;
     border-bottom: 2px solid #3498db;
     padding-bottom: 5px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 
 h2 {
@@ -59,7 +59,20 @@ img {
     font-weight: bold;
     color: #2980b9;
 }
- 
+
+#darkmodetoggle {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 9px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+#darkmodetoggle:hover {
+    background-color: #1a252f;
+}
 /*class selectors*/
 .intro text {
     font-size: 1.1em;
@@ -160,9 +173,8 @@ img {
         font-size: 0.9rem;
         font-weight: bold;
     }
-
 /* --- CSS Grid Project Gallery & Clickable Cards --- */
-       #projectgallery {
+    #projectgallery {
         background-color: #f0f4f8;
         border-left: 5px solid #2980b9;
         padding: 15px;
@@ -289,7 +301,6 @@ img {
     .removegoalbtn:hover {
         background-color: #c0392b;
     }
-
     /* Medium-width Layout (Tablet view ~800px) */
     @media screen and (max-width: 900px) {
         body {margin: 15px;}
@@ -316,9 +327,16 @@ img {
                 border-radius: 4px;
                 box-shadow: 0 1px 3px rgba(0,0,0,0.05);
             }
+
+        body.dark .footer.nav a {
+            background-color: #242d3d;
+            color: #79c0ff;
+        }
         /* Adapt project gallery to a single column  */
         .projectgrid {grid-template-columns: 1fr;}
     }
+
+/* --- Contact Form,  Counter &  Thank-You Box --- */
 
 #contact {
     background-color: #f0f4f8;
@@ -350,12 +368,12 @@ img {
         box-sizing: border-box;
         font: inherit;
         background-color: #ffffff;
+        color: #333333;
     }
 
     #contact button {
         background-color: #2980b9;
         color: white;
-        border: none;
         padding: 12px;
         border-radius: 5px;
         cursor: pointer;
@@ -547,11 +565,10 @@ body.dark {
             outline: 3px solid #f0883e;
             background-color: #2d3a50;
         }
-
-    body.dark #biosection,
-    body.dark #listsection,
-    body.dark #infosection {
-        background-color: #1b2230;
-        color: #e6edf3;
-        border-color: #d29922;
-    }
+      body.dark #biosection,
+     body.dark #listsection,
+     body.dark #infosection {
+          background-color: #1b2230;
+          color: #e6edf3;
+         border-color: #d29922;
+           }
