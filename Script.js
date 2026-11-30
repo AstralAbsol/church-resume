@@ -86,6 +86,54 @@ projectCards.forEach(function (card) {
             detailsEl.hidden = false;
         } else {
             detailsEl.textContent = "";
+
+            //  A list visitors can add to
+const goalInput = document.querySelector("#goalinput");
+const addGoalBtn = document.querySelector("#addgoalbtn");
+const goalList = document.querySelector("#goallist");
+const goalFeedback = document.querySelector("#goalfeedback");
+
+function addGoalItem() {
+    const text = goalInput.value.trim();
+
+    if (text === "") {
+        goalFeedback.textContent = "Please enter a goal before adding it to the list.";
+        goalInput.focus();
+        return;
+    }
+
+    goalFeedback.textContent = "";
+
+    const li = document.createElement("li");
+    li.className = "goalitem";
+
+    const span = document.createElement("span");
+    span.textContent = text;
+
+    const removeBtn = document.createElement("button");
+    removeBtn.type = "button";
+    removeBtn.className = "removegoalbtn";
+    removeBtn.textContent = "Remove";
+    removeBtn.addEventListener("click", function () {
+        li.remove();
+    });
+
+    li.appendChild(span);
+    li.appendChild(removeBtn);
+    goalList.appendChild(li);
+
+    goalInput.value = "";
+    goalInput.focus();
+}
+
+addGoalBtn.addEventListener("click", addGoalItem);
+
+goalInput.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        event.preventDefault();
+        addGoalItem();
+    }
+});
             detailsEl.hidden = true;
         }
     });
