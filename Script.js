@@ -156,3 +156,6 @@ function updateCharCounter() {
         charCounter.classList.remove("nearlimit");
     }
 }
+
+messageTextarea.addEventListener("input", updateCharCounter);
+updateCharCounter();
