@@ -140,3 +140,19 @@ goalInput.addEventListener("keydown", function (event) {
     }
 });
          
+//  Live character counter
+const messageTextarea = document.querySelector("#message");
+const charCounter = document.querySelector("#charcounter");
+const maxChars = Number(messageTextarea.getAttribute("maxlength")) || 500;
+const warningThreshold = 450;
+
+function updateCharCounter() {
+    const currentLength = messageTextarea.value.length;
+    charCounter.textContent = `${currentLength} / ${maxChars} characters`;
+
+    if (currentLength >= warningThreshold) {
+        charCounter.classList.add("nearlimit");
+    } else {
+        charCounter.classList.remove("nearlimit");
+    }
+}
