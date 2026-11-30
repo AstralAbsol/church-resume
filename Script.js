@@ -41,7 +41,6 @@ header.addEventListener("click", function () {
 
 // Time based greeting
 const greetingEl = document.querySelector("#greeting");
-const myname = "Blaine"; // Make sure this variable is defined
 
 function getTimeGreeting(hour) {
   if (hour >= 0 && hour < 5) {
@@ -51,12 +50,16 @@ function getTimeGreeting(hour) {
   } else if (hour < 17) {
     return `Good afternoon, ${myname}. Hard at work, huh?`;
   } else if (hour < 22) {
-    return `Good evening, ${myname}. Don't stay up too late.`;
+    return `Good evening, ${myname}. Don't stay up too late!`;
+  } else {
+    return `Up late, ${myname}? You should really get to bed.`;
   }
 }
 
-const currentHour = new Date().getHours();
-greetingEl.textContent = getTimeGreeting(currentHour);
+if (greetingEl) {
+  const currentHour = new Date().getHours();
+  greetingEl.textContent = getTimeGreeting(currentHour);
+}
 //  Dark mode button
 const darkModeBtn = document.querySelector("#darkmodetoggle");
 
