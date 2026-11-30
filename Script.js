@@ -46,11 +46,11 @@ function getTimeGreeting(hour) {
     if (hour >= 0 & hour < 5) {
         return `Don't you think its a bit early, ${myname}?`;
     } else if (hour < 12) {
-        return `Good afternoon, ${myname}. ready to get to work`;
+        return `Good afternoon, ${myname}. ready to get to work.`;
     } else if (hour < 17) {
         return `Good evening, ${myname}. hard at work huh?`;
     } else if (hour < 22) {
-        return `Good night, ${myname}.dont stay up too late`;
+        return `Good night, ${myname}.dont stay up too late.`;
     } 
 }
 if (greetingEl) {
