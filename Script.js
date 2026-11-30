@@ -159,3 +159,25 @@ function updateCharCounter() {
 
 messageTextarea.addEventListener("input", updateCharCounter);
 updateCharCounter();
+
+// Contact form with a thankyou message
+const contactForm = document.querySelector("#contactform");
+const nameInput = document.querySelector("#name");
+const subjectSelect = document.querySelector("#subject");
+const thankYouBox = document.querySelector("#thankyoumessage");
+
+contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const visitorname = nameInput.value.trim();
+    const chosenreason = subjectSelect.value;
+
+    thankYouBox.innerHTML = `
+        <p><strong>Thank you, ${visitorname}!</strong></p>
+        <p>Your message regarding <strong>${chosenreason}</strong> has been received.</p>
+    `;
+    thankYouBox.hidden = false;
+
+    contactForm.reset();
+    updateCharCounter();
+});
