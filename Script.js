@@ -51,9 +51,6 @@ function getTimeGreeting(hour) {
         return `Good evening, ${myname}. hard at work huh?`;
     } else if (hour < 22) {
         return `Good night, ${myname}.dont stay up too late`;
-    }  else {
-        return `Up late, ${blaine}? you should really get to bed.`;
-    }
 }
     const currentHour = new Date().getHours();
     greetingEl.textContent = getTimeGreeting(currentHour);
