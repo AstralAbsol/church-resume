@@ -40,6 +40,7 @@ header.addEventListener("click", function () {
 });
 
 // Time based greeting
+//  Time based greeting
 const greetingEl = document.querySelector("#greeting");
 
 function getTimeGreeting(hour) {
@@ -51,7 +52,9 @@ function getTimeGreeting(hour) {
         return `Good evening, ${myname}. hard at work huh?`;
     } else if (hour < 22) {
         return `Good night, ${myname}.dont stay up too late`;
+    }  
 }
+if (greetingEl) {
     const currentHour = new Date().getHours();
     greetingEl.textContent = getTimeGreeting(currentHour);
 }
